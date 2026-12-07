@@ -1,0 +1,78 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MG",
+  "name": "Madagascar"
+ },
+ "at": "2026-12-07T19:34:34Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 51042,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 13142,
+   "bytes": 899740,
+   "south": -25.5959,
+   "north": -21.2531
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12431,
+   "bytes": 899748,
+   "south": -21.2527,
+   "north": -18.9228
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12444,
+   "bytes": 899729,
+   "south": -18.9229,
+   "north": -18.6846
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12279,
+   "bytes": 899760,
+   "south": -18.6843,
+   "north": -12.2841
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 746,
+   "bytes": 53889,
+   "south": -12.2841,
+   "north": -11.952
+  }
+ ],
+ "bytes": 3652866,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 21763,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13276,
+    "bytes": 899742,
+    "south": -25.5959,
+    "north": -19.6587
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 8487,
+    "bytes": 586068,
+    "south": -19.6588,
+    "north": -11.952
+   }
+  ],
+  "bytes": 1485810,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-mg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 8837
+}
