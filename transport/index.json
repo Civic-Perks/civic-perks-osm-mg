@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "MG",
+  "name": "Madagascar"
+ },
+ "at": "2026-12-23T16:23:14Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 5178,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 5178,
+   "bytes": 587298,
+   "south": -25.5658,
+   "north": -12.242
+  }
+ ],
+ "bytes": 587298,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 223,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 223,
+    "bytes": 158239
+   }
+  ],
+  "bytes": 158239,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

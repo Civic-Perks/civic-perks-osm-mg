@@ -4,8 +4,9 @@ The named places and the cities of **Madagascar** (MG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 51,042 places in 5 part(s) of this repository
-- 21,763 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 51,146 places in 5 part(s) of this repository
+- 21,802 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 5,178 transport stops and 223 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **8 cities**, **119 towns** and 21,636 smaller settlements, 21,763 rows in all:
+The cities and towns this repository names — **8 cities**, **119 towns** and 21,675 smaller settlements, 21,802 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -40,7 +41,7 @@ The cities and towns this repository names — **8 cities**, **119 towns** and 2
 | Amboasary | town | -25.0359 | 46.3853 |
 | Ambodifotatra | town | -16.9996 | 49.8526 |
 | Ambohidratrimo | town | -18.8186 | 47.4395 |
-| Ambohimahasoa | town | -21.1064 | 47.2145 |
+| Ambohimahasoa | town | -21.1064 | 47.2144 |
 | Ambondromamy | town | -16.4369 | 47.1569 |
 | Ambositra | town | -20.5328 | 47.2450 |
 | Ambovombe | town | -25.1784 | 46.0877 |
@@ -99,7 +100,7 @@ The cities and towns this repository names — **8 cities**, **119 towns** and 2
 | Ivohibe | town | -22.4810 | 46.8881 |
 | Kandreho | town | -17.4841 | 46.0947 |
 | Maevatanàna | town | -16.9497 | 46.8283 |
-| Mahabo | town | -20.3777 | 44.6692 |
+| Mahabo | town | -20.3801 | 44.6677 |
 | Mahanoro | town | -19.9002 | 48.8095 |
 | Mahavelona | town | -17.6789 | 49.5119 |
 | Mahitsy | town | -18.7482 | 47.3453 |
